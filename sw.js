@@ -1,6 +1,6 @@
 // Service worker: keeps a copy of the app so it opens without an internet connection.
 // The build puts a hash of the files in the cache name, so every new build replaces the old copy.
-const CACHE = 'geracoes-ec5f1b410040';
+const CACHE = 'geracoes-ffefe991ac5b';
 const FONTS = 'geracoes-fontes';
 const FILES = [
   './index.html',
