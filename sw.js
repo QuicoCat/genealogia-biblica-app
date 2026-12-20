@@ -1,6 +1,6 @@
 // Separate installations on the same origin. Only the small shell changes with every build.
 const ROOT = self.registration.scope;
-const CACHE = ROOT + 'geracoes-fb426944f4c5';
+const CACHE = ROOT + 'geracoes-033f6911629c';
 const MEDIA = ROOT + 'geracoes-media';
 const FONTS = ROOT + 'geracoes-fontes';
 // A manifest of content-addressed URLs, not a list of files to download.
